@@ -1,0 +1,10 @@
+jab b app ko run krna chahtay ho to sab sa pehly project folder open kr k ne terminal oprn kr k 
+".\venv\Scripts\activate" is ko run kray phir
+"streamlit run app.py" is ko run kray 
+Agar browser auto open nahi hota, to terminal mein jo link aaye usay copy karke browser mein paste karo — kuch aisa hoga:
+
+nginx
+Copy
+Edit
+Local URL: http://localhost:8501
+
